@@ -11,6 +11,8 @@
 ![License](https://img.shields.io/badge/license-MIT-C0452F?style=flat-square)
 ![零依赖](https://img.shields.io/badge/dependencies-none-2E5E8C?style=flat-square)
 
+**▶ [在线试玩](https://tryworld2026.github.io/red-paper-kite/)** —— 无需安装，无需构建。
+
 <a href="README.md"><strong>English</strong></a>
 
 ## 核心设计
