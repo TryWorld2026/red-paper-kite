@@ -11,8 +11,6 @@ You must find her before dawn. And the first of the three rules the matchmaker g
 ![License](https://img.shields.io/badge/license-MIT-C0452F?style=flat-square)
 ![Zero dependencies](https://img.shields.io/badge/dependencies-none-2E5E8C?style=flat-square)
 
-**▶ [Play in your browser](https://tryworld2026.github.io/red-paper-kite/)** — no install, no build.
-
 <a href="README.zh-CN.md"><strong>简体中文（原文）</strong></a>
 
 > **On this translation**: the game's central mechanic is Chinese naming custom — the three kinds of name a woman can be recorded under (`父名` a name given by her father, `夫名` one given by her husband, `自名` one she wrote for herself) and the ritual propriety (`礼数`) that governs who may speak and when. Both are kept in Chinese with an explanation at first use, because translating them would erase the thing the game is about. The [Simplified Chinese version](README.zh-CN.md) is the original.
